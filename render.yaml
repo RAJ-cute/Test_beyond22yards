@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: ipl-manager-api
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    region: singapore # or oregon / frankfurt
+    envVars:
+      - key: PORT
+        value: 4000
+      - key: NODE_ENV
+        value: production
+      - key: FRONTEND_URL
+        sync: false
+      - key: SAVE_SIGNING_SECRET
+        sync: false
+      - key: INTERNAL_API_SECRET
+        sync: false

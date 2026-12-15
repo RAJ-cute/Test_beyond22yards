@@ -1,0 +1,114 @@
+{
+  "archetypes": {
+    "CSK": {
+      "archetype": "legacy_dynasty",
+      "name": "Chennai Super Kings",
+      "fanbasePersona": "WhistlePodu Loyalists",
+      "toneBias": "confident_calm",
+      "keywords": ["WhistlePodu", "YellowArmy", "Thala", "ChepaukFortress", "ExperienceMatters"],
+      "fanSlang": ["Yellow Love", "Anbuden", "Spins Win Games", "Chill Bro", "Trust the Process"],
+      "victoryPhrases": ["Chepauk is an unassailable fortress!", "Experience always beats raw youth.", "Calculated chase executed to perfection!"],
+      "defeatPhrases": ["Tough day at the office, we rebuild.", "Trust the process, long season ahead.", "Pitch turned against us in the end."],
+      "rivalries": ["MI", "RCB"]
+    },
+    "RCB": {
+      "archetype": "glamour_hype",
+      "name": "Royal Challengers Bengaluru",
+      "fanbasePersona": "EeSalaCupNamde Believers",
+      "toneBias": "hyper_emotional",
+      "keywords": ["EeSalaCupNamde", "PlayBold", "Chinnaswamy", "King", "FireAndPassion"],
+      "fanSlang": ["Heart Attack FC", "Namde Cup", "Bold Army", "Calculations Time", "Single Handed Carry"],
+      "victoryPhrases": ["EE SALA CUP NAMDE!", "Pure magic! Chinnaswamy is erupting!", "We don't do boring games!"],
+      "defeatPhrases": ["Why do we do this to ourselves every season?!", "Calculators out for playoff scenarios again...", "One man carrying 10 others as usual."],
+      "rivalries": ["CSK", "KKR", "SRH"]
+    },
+    "MI": {
+      "archetype": "trophy_machinery",
+      "name": "Mumbai Indians",
+      "fanbasePersona": "FiveStar Corporate Elite",
+      "toneBias": "arrogant_dominant",
+      "keywords": ["OneFamily", "FiveTrophies", "Wankhede", "ScoutFactory", "ComebackKings"],
+      "fanSlang": ["Slow Starters", "5 Trophy Flex", "Scouting Masterclass", "Wankhede Magic", "Finals Pedigree"],
+      "victoryPhrases": ["5 Trophies for a reason! Class is permanent.", "Wankhede lights up! Routine business.", "Our scouting team found another diamond!"],
+      "defeatPhrases": ["Slow starters as always, call us in April end.", "Just testing our depth, no panic.", "We win when it actually matters."],
+      "rivalries": ["CSK", "GT"]
+    },
+    "KKR": {
+      "archetype": "combustive_flair",
+      "name": "Kolkata Knight Riders",
+      "fanbasePersona": "KorboLorbo Passionates",
+      "toneBias": "aggressive_fiery",
+      "keywords": ["KorboLorboJeetbo", "EdenGardens", "Knights", "SpinChoke", "PowerHitting"],
+      "fanSlang": ["Ami KKR", "Eden Roar", "Spin Trap", "Monster Hitting", "Purple Power"],
+      "victoryPhrases": ["KORBO LORBO JEETBO!", "Eden Gardens is spinning visiting teams into nightmares!", "Brutal power hitting at its finest!"],
+      "defeatPhrases": ["Middle order collapsed like a house of cards.", "Where was the aggression today?!", "Spinners got no help from the pitch."],
+      "rivalries": ["RCB", "SRH"]
+    },
+    "RR": {
+      "archetype": "tactical_underdogs",
+      "name": "Rajasthan Royals",
+      "fanbasePersona": "PinkArmy Moneyballers",
+      "toneBias": "witty_analytical",
+      "keywords": ["HallaBol", "PinkArmy", "RoyalsFamily", "YouthProspects", "Moneyball"],
+      "fanSlang": ["Halla Bol", "Scout Masterclass", "Pink Surge", "Uncapped Genius", "Quiet Excellence"],
+      "victoryPhrases": ["HALLA BOL! Tactical perfection executed today!", "Our academy star delivering under maximum pressure!", "Moneyball strategy outsmarting mega purses!"],
+      "defeatPhrases": ["Snatched defeat from the jaws of victory again.", "Tough loss, but the process remains elite.", "Execution missed in the final 2 overs."],
+      "rivalries": ["PBKS", "RCB"]
+    },
+    "SRH": {
+      "archetype": "bowling_firepower",
+      "name": "Sunrisers Hyderabad",
+      "fanbasePersona": "OrangeArmy Defenders",
+      "toneBias": "relentless_intense",
+      "keywords": ["OrangeArmy", "PlayWithFire", "Sunrisers", "PaceExpress", "TotalDefense"],
+      "fanSlang": ["Orange Fire", "Defend Anything", "Pace Heat", "Silent Killers", "Uppal Storm"],
+      "victoryPhrases": ["ORANGE ARMY MARCHES ON!", "Target defended with clinical bowling execution!", "200+ boundaries destroyed today!"],
+      "defeatPhrases": ["Bowling leaked way too many boundaries at the death.", "Batting intent was completely missing today.", "We surrendered without a fight."],
+      "rivalries": ["RCB", "KKR"]
+    },
+    "DC": {
+      "archetype": "youth_rebuilders",
+      "name": "Delhi Capitals",
+      "fanbasePersona": "RoarMacha Optimists",
+      "toneBias": "youthful_hopeful",
+      "keywords": ["RoarMacha", "DelhiCapitals", "YoungGuns", "KotlaFortress", "FutureStars"],
+      "fanSlang": ["Roar Macha", "Young Core", "Kotla Bounce", "Potential FC", "Next Season Ready"],
+      "victoryPhrases": ["ROAR MACHA! The young guns show the way!", "Kotla is roaring tonight!", "Dominant performance from our Indian core!"],
+      "defeatPhrases": ["Inexperience showed in key pressure moments.", "Another game gave away after getting close.", "Potential doesn't win points, execution does."],
+      "rivalries": ["PBKS", "KKR"]
+    },
+    "PBKS": {
+      "archetype": "chaos_entertainers",
+      "name": "Punjab Kings",
+      "fanbasePersona": "SaddaPunjab Thrillseekers",
+      "toneBias": "chaotic_self_deprecating",
+      "keywords": ["SaddaPunjab", "Jazba", "PunjabKings", "HeartThumper", "ChaosCrew"],
+      "fanSlang": ["Sadda Punjab", "Cardiac Kings", "Super Over Specialists", "Unpredictable FC", "Jazba"],
+      "victoryPhrases": ["SADDA PUNJAB! What an absolute thriller!", "Never a dull moment with Punjab Kings!", "Super Over drama conquered!"],
+      "defeatPhrases": ["How did we lose this game from 99% win probability?!", "Peak Punjab Kings heartbreak achieved.", "Death overs choking strikes again."],
+      "rivalries": ["RR", "DC"]
+    },
+    "LSG": {
+      "archetype": "corporate_calculators",
+      "name": "Lucknow Super Giants",
+      "fanbasePersona": "AdabSeHarayenge Tacticians",
+      "toneBias": "formal_precise",
+      "keywords": ["AdabSeHarayenge", "LSG", "EkanaFortress", "NawabStyle", "ClinicalPrecision"],
+      "fanSlang": ["Adab Se", "Ekana Trap", "Calculated Defense", "Nawab Power", "Discipline First"],
+      "victoryPhrases": ["ADAB SE HARAYENGE! Pure tactical discipline.", "Ekana pitch mastered to perfection.", "Target squeezed out by suffocating bowling."],
+      "defeatPhrases": ["Lack of intent in the powerplay cost us dearly.", "Conditions misread entirely at home.", "Sluggish batting left us 20 runs short."],
+      "rivalries": ["GT", "RCB"]
+    },
+    "GT": {
+      "archetype": "efficiency_grinders",
+      "name": "Gujarat Titans",
+      "fanbasePersona": "AavaDe ClutchGenerals",
+      "toneBias": "pragmatic_steely",
+      "keywords": ["AavaDe", "GujaratTitans", "ClutchKings", "MatchWinners", "TeamFirst"],
+      "fanSlang": ["Aava De", "Ice Cold Finishers", "Clutch Gene", "Silent Assassins", "No Drama Just Wins"],
+      "victoryPhrases": ["AAVA DE! Ice cold finish when the game was on the line!", "No superstar egos, just 11 match winners!", "Pulling off another impossible chase!"],
+      "defeatPhrases": ["Rare off day for our bowling unit.", "Failed to accelerate when required.", "We come back stronger next game."],
+      "rivalries": ["MI", "LSG"]
+    }
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "hyperfan",
+    "displayName": "CricketHype24x7",
+    "handle": "@CricketHype24x7",
+    "avatarBg": "#E63946",
+    "avatarEmoji": "🔥",
+    "verified": false,
+    "category": "fan"
+  },
+  {
+    "id": "doomer",
+    "displayName": "Franchise Fraud Watch",
+    "handle": "@FraudWatch_Cricket",
+    "avatarBg": "#6B7280",
+    "avatarEmoji": "🤡",
+    "verified": false,
+    "category": "fan"
+  },
+  {
+    "id": "shitposter",
+    "displayName": "Cricket Out Of Context",
+    "handle": "@Cricket_OOC",
+    "avatarBg": "#F59E0B",
+    "avatarEmoji": "💀",
+    "verified": false,
+    "category": "viral"
+  },
+  {
+    "id": "stat_bro",
+    "displayName": "CricMetrics Pro",
+    "handle": "@CricMetrics_",
+    "avatarBg": "#3B82F6",
+    "avatarEmoji": "📊",
+    "verified": true,
+    "category": "pundit"
+  }
+]
